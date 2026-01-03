@@ -2,18 +2,20 @@ import React, { useState } from 'react';
 import { useTranslations, useLocale } from 'next-intl';
 import { crops } from '../data/crops';
 import CropCard from './CropCard';
-import { Sun, Droplets, Ruler } from 'lucide-react';
+import { Sun, Droplets, Ruler, Thermometer } from 'lucide-react';
 
 export default function Matcher() {
     const t = useTranslations('matcher');
     const tCrops = useTranslations('crops');
+    const tHardiness = useTranslations('hardiness');
     const locale = useLocale();
 
     const [step, setStep] = useState(1);
     const [env, setEnv] = useState({
         sunlight: 3,
         space: 2,
-        isLazy: false
+        isLazy: false,
+        zone: 7  // 默认 Zone 7 温和气候
     });
     const [results, setResults] = useState([]);
 
@@ -29,6 +31,12 @@ export default function Matcher() {
 
             if (crop.requirements.space > env.space) {
                 return { ...crop, score: 0 };
+            }
+
+            // USDA Hardiness Zone Check
+            // 如果是户外种植 (space > 1) 且用户所在区比作物最低耐寒区冷，则不推荐
+            if (env.space > 1 && crop.hardiness && env.zone < crop.hardiness.minZone) {
+                return { ...crop, score: 0, vetoReason: 'zone_too_cold' };
             }
 
             if (env.isLazy && crop.requirements.water_frequency > 3) {
@@ -168,6 +176,23 @@ export default function Matcher() {
                             <span className="text-stone-600 dark:text-stone-400">{t('watering.lazy')}</span>
                         </label>
                     </div>
+                </div>
+
+                <div>
+                    <label className="flex items-center gap-2 text-sm font-medium text-stone-700 dark:text-stone-300 mb-3">
+                        <Thermometer className="w-4 h-4" />
+                        {tHardiness('label')}
+                    </label>
+                    <select
+                        value={env.zone}
+                        onChange={(e) => setEnv({ ...env, zone: Number(e.target.value) })}
+                        className="w-full p-3 rounded-xl border border-stone-200 dark:border-stone-700 bg-white dark:bg-neutral-800 text-stone-700 dark:text-stone-300 focus:ring-2 focus:ring-green-500 outline-none"
+                    >
+                        <option value={3}>{tHardiness('zone3')}</option>
+                        <option value={5}>{tHardiness('zone5')}</option>
+                        <option value={7}>{tHardiness('zone7')}</option>
+                        <option value={9}>{tHardiness('zone9')}</option>
+                    </select>
                 </div>
 
                 <button

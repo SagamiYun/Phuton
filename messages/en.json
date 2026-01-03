@@ -62,6 +62,44 @@
         "difficulty": "Difficulty",
         "attributes": "Crop Attributes"
     },
+    "hardiness": {
+        "title": "USDA Hardiness Zone",
+        "label": "Your Hardiness Zone",
+        "zone3": "Zone 3 (Very Cold -40°F~-30°F)",
+        "zone5": "Zone 5 (Cold -20°F~-10°F)",
+        "zone7": "Zone 7 (Mild 0°F~10°F)",
+        "zone9": "Zone 9 (Warm 20°F~30°F)",
+        "compatible": "✅ Suitable for outdoor planting",
+        "needsProtection": "⚠️ Needs indoor shelter or protection in winter",
+        "tooHot": "⚠️ May overheat in summer, needs shade"
+    },
+    "photoperiod": {
+        "shortDay": "Short-day Plant",
+        "longDay": "Long-day Plant",
+        "dayNeutral": "Day-neutral Plant",
+        "warning": "⚠️ Photoperiod mismatch, may not flower/fruit",
+        "bolting": "⚠️ Prone to bolting in long days"
+    },
+    "companionship": {
+        "title": "Companionship",
+        "good": "Good Neighbors",
+        "bad": "Bad Neighbors",
+        "warning": "⚠️ {plant1} and {plant2} are bad neighbors, keep them apart!"
+    },
+    "vpd": {
+        "title": "VPD Calculator",
+        "calculate": "Calculate VPD",
+        "temp": "Temperature (°C)",
+        "humidity": "Humidity (%)",
+        "value": "VPD Value",
+        "status": {
+            "danger_low": "Danger (Too Low) - Mold Risk",
+            "low": "Low - Good for Clones",
+            "optimal": "Optimal - Fast Growth",
+            "high": "High - Good for Flowering",
+            "danger_high": "Danger (Too High) - Dehydration"
+        }
+    },
     "crops": {
         "tomato": {
             "name": "Tomato",

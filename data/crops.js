@@ -16,7 +16,21 @@ export const crops = [
         weight_profile: {
             sunlight_weight: 0.4,
             water_weight: 0.2
-        }
+        },
+        // USDA 耐寒分区：番茄喜温，Zone 5-11
+        hardiness: {
+            minZone: 5,
+            maxZone: 11
+        },
+        // 光周期：中性植物，开花不受日照长度影响
+        photoperiod: "day-neutral",
+        // 化感作用：朋友圈
+        companionship: {
+            good: ["basil", "carrot"],
+            bad: ["chili", "potato"] // 茄科相克
+        },
+        // VPD 范围 (kPa)
+        vpd_range: { min: 0.8, max: 1.2 }
     },
     {
         id: "mint",
@@ -35,7 +49,21 @@ export const crops = [
         weight_profile: {
             sunlight_weight: 0.1,
             water_weight: 0.5
-        }
+        },
+        // USDA 耐寒分区：薄荷极耐寒，Zone 3-11
+        hardiness: {
+            minZone: 3,
+            maxZone: 11
+        },
+        // 光周期：长日照植物（夏季开花）
+        photoperiod: "long-day",
+        // 化感作用
+        companionship: {
+            good: ["tomato", "cabbage"],
+            bad: ["strawberry"] // 根系侵略性强
+        },
+        // VPD 范围
+        vpd_range: { min: 0.5, max: 1.0 }
     },
     {
         id: "strawberry",
@@ -54,7 +82,21 @@ export const crops = [
         weight_profile: {
             sunlight_weight: 0.3,
             water_weight: 0.3
-        }
+        },
+        // USDA 耐寒分区：草莓耐寒，Zone 3-10
+        hardiness: {
+            minZone: 3,
+            maxZone: 10
+        },
+        // 光周期：短日照植物（秋季花芽分化）
+        photoperiod: "short-day",
+        // 化感作用
+        companionship: {
+            good: ["lettuce", "spinach"],
+            bad: ["cabbage", "mint"]
+        },
+        // VPD 范围
+        vpd_range: { min: 0.8, max: 1.1 }
     },
     {
         id: "chili",
@@ -73,7 +115,21 @@ export const crops = [
         weight_profile: {
             sunlight_weight: 0.4,
             water_weight: 0.1
-        }
+        },
+        // USDA 耐寒分区：辣椒怕冷，Zone 9-12（寒冷地区需作一年生栽培）
+        hardiness: {
+            minZone: 9,
+            maxZone: 12
+        },
+        // 光周期：中性植物
+        photoperiod: "day-neutral",
+        // 化感作用
+        companionship: {
+            good: ["basil", "onion"],
+            bad: ["tomato", "bean"]
+        },
+        // VPD 范围
+        vpd_range: { min: 0.8, max: 1.5 }
     },
     {
         id: "lettuce",
@@ -92,6 +148,20 @@ export const crops = [
         weight_profile: {
             sunlight_weight: 0.2,
             water_weight: 0.4
-        }
+        },
+        // USDA 耐寒分区：生菜耐寒，Zone 4-9
+        hardiness: {
+            minZone: 4,
+            maxZone: 9
+        },
+        // 光周期：长日照植物（夏季易抽苔变苦）
+        photoperiod: "long-day",
+        // 化感作用
+        companionship: {
+            good: ["strawberry", "carrot"],
+            bad: ["parsley"]
+        },
+        // VPD 范围
+        vpd_range: { min: 0.6, max: 1.0 }
     }
 ];

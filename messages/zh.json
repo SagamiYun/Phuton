@@ -62,6 +62,44 @@
         "difficulty": "难度",
         "attributes": "作物属性"
     },
+    "hardiness": {
+        "title": "USDA 耐寒区",
+        "label": "您所在的耐寒区",
+        "zone3": "Zone 3 (极寒 -40°C~-34°C)",
+        "zone5": "Zone 5 (寒冷 -29°C~-23°C)",
+        "zone7": "Zone 7 (温和 -18°C~-12°C)",
+        "zone9": "Zone 9 (温暖 -7°C~-1°C)",
+        "compatible": "✅ 适合户外种植",
+        "needsProtection": "⚠️ 冬季需移入室内或防寒保护",
+        "tooHot": "⚠️ 夏季高温需遮阴降温"
+    },
+    "photoperiod": {
+        "shortDay": "短日照植物",
+        "longDay": "长日照植物",
+        "dayNeutral": "中性植物",
+        "warning": "⚠️ 当前季节日照时长不符，可能只长叶不开花",
+        "bolting": "⚠️ 长日照季节易抽苔变苦"
+    },
+    "companionship": {
+        "title": "植物朋友圈",
+        "good": "最佳拍档",
+        "bad": "死对头",
+        "warning": "⚠️ {plant1} 和 {plant2} 是冤家，建议分开种植！"
+    },
+    "vpd": {
+        "title": "VPD 蒸腾压力",
+        "calculate": "计算 VPD",
+        "temp": "温度 (°C)",
+        "humidity": "湿度 (%)",
+        "value": "VPD 值",
+        "status": {
+            "danger_low": "危险 (过低) - 霉菌风险",
+            "low": "低 - 适合幼苗/扦插",
+            "optimal": "最佳 - 高速生长",
+            "high": "高 - 适合开花/结果",
+            "danger_high": "危险 (过高) - 脱水风险"
+        }
+    },
     "crops": {
         "tomato": {
             "name": "番茄",
