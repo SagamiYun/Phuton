@@ -1,0 +1,63 @@
+---
+title: 生菜 (Lettuce)
+---
+
+import { crops } from '../../data/crops'
+import CropRadarChart from '../../components/RadarChart'
+
+# 生菜种植指南 🥬
+
+<div className="flex flex-col md:flex-row gap-8 my-8">
+  <div className="w-full md:w-1/2">
+    <img 
+      src={crops[4].image} 
+      alt="生菜" 
+      className="rounded-2xl shadow-lg w-full h-64 object-cover"
+    />
+  </div>
+  <div className="w-full md:w-1/2">
+    <CropRadarChart data={crops[4].requirements} />
+  </div>
+</div>
+
+## 核心属性
+
+| 属性 | 等级 | 说明 |
+| :--- | :--- | :--- |
+| ☀️ 光照 | ⭐⭐⭐ | 喜冷凉，怕高温暴晒 |
+| 💧 水分 | ⭐⭐⭐⭐ | 喜湿润，缺水叶子发苦 |
+| 🌱 难度 | ⭐ | 阳台种菜入门首选 |
+
+## 种植时间轴
+
+```mermaid
+graph LR
+    A[播种] -->|3-5天| B(出苗)
+    B -->|20天| C(间苗)
+    C -->|30天| D(旺盛生长)
+    D -->|45天| E[采收]
+    style A fill:#e1f8e8,stroke:#3ba66b
+    style E fill:#dcfce7,stroke:#16a34a
+```
+
+## 避坑指南 🛡️
+
+> [!NOTE]
+> **随吃随剥**
+> 散叶生菜可以不用整株拔起，想吃的时候剥几片外面的叶子，里面的心还会继续长。
+
+### 常见问题
+1. **味道发苦？**
+   - 原因：缺水、温度太高或抽苔开花。
+   - 对策：保持水分充足，夏天遮阴降温，及时采收。
+
+2. **徒长细弱？**
+   - 原因：光照不足或种植太密。
+   - 对策：增加光照，及时“间苗”（拔掉太挤的小苗）。
+
+## 步骤 Checklist
+
+- [ ] **播种**：种子细小，撒播即可，覆土要极薄（或不覆土）。
+- [ ] **保湿**：播种后喷水保湿，避免冲散种子。
+- [ ] **间苗**：小苗长出 2-3 片真叶时，拔掉弱苗，保持株距。
+- [ ] **采收**：长大了就可以吃，不要等太老。

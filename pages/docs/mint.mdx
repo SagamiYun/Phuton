@@ -1,0 +1,62 @@
+---
+title: 薄荷 (Mint)
+---
+
+import { crops } from '../../data/crops'
+import CropRadarChart from '../../components/RadarChart'
+
+# 薄荷种植指南 🌿
+
+<div className="flex flex-col md:flex-row gap-8 my-8">
+  <div className="w-full md:w-1/2">
+    <img 
+      src={crops[1].image} 
+      alt="薄荷" 
+      className="rounded-2xl shadow-lg w-full h-64 object-cover"
+    />
+  </div>
+  <div className="w-full md:w-1/2">
+    <CropRadarChart data={crops[1].requirements} />
+  </div>
+</div>
+
+## 核心属性
+
+| 属性 | 等级 | 说明 |
+| :--- | :--- | :--- |
+| ☀️ 光照 | ⭐⭐ | 喜半阴，避免烈日暴晒 |
+| 💧 水分 | ⭐⭐⭐⭐⭐ | 极度喜水，缺水立马倒伏 |
+| 🌱 难度 | ⭐ | 有手就行，不死神草 |
+
+## 种植时间轴
+
+```mermaid
+graph LR
+    A[扦插/播种] -->|3-5天| B(生根)
+    B -->|15天| C(爆盆)
+    C -->|随时| D[采摘]
+    style A fill:#e1f8e8,stroke:#3ba66b
+    style D fill:#dcfce7,stroke:#16a34a
+```
+
+## 避坑指南 🛡️
+
+> [!CAUTION]
+> **不要地栽！不要地栽！**
+> 薄荷根系侵略性极强，会像野草一样占领你的整个花园。请务必盆栽限制其生长。
+
+### 常见问题
+1. **叶子发黄枯萎？**
+   - 原因：缺水或根系长满盆了。
+   - 对策：立即浇透水；如果是根系太满，需要换大盆或分株。
+
+2. **徒长（长得细长难看）？**
+   - 原因：光照太弱。
+   - 对策：移到光线明亮处，并进行“剃头”修剪。
+
+## 步骤 Checklist
+
+- [ ] **获取苗源**：推荐直接买盆栽或剪一段枝条水培。
+- [ ] **日常浇水**：土表干了就浇透，夏天可能早晚都要浇。
+- [ ] **修剪**：越剪越长，不要舍不得，经常摘心能促进分枝。
+- [ ] **施肥**：偶尔给点氮肥，叶子会更绿更大。

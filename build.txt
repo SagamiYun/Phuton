@@ -1,0 +1,10 @@
+yarn run v1.22.22
+warning package.json: No license field
+$ next build
+- [31merror[0m [nextra] Error validating nextraConfig
+⨯ Failed to load next.config.js, see more info here https://nextjs.org/docs/messages/next-config-error
+
+> Build error occurred
+✖ Unrecognized keys: "theme", "themeConfig"
+error Command failed with exit code 1.
+info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.

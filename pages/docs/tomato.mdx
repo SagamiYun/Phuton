@@ -1,0 +1,64 @@
+---
+title: 番茄 (Tomato)
+---
+
+import { crops } from '../../data/crops'
+import CropRadarChart from '../../components/RadarChart'
+
+# 番茄种植指南 🍅
+
+<div className="flex flex-col md:flex-row gap-8 my-8">
+  <div className="w-full md:w-1/2">
+    <img 
+      src={crops[0].image} 
+      alt="番茄" 
+      className="rounded-2xl shadow-lg w-full h-64 object-cover"
+    />
+  </div>
+  <div className="w-full md:w-1/2">
+    <CropRadarChart data={crops[0].requirements} />
+  </div>
+</div>
+
+## 核心属性
+
+| 属性 | 等级 | 说明 |
+| :--- | :--- | :--- |
+| ☀️ 光照 | ⭐⭐⭐⭐⭐ | 需要全日照，每天至少 6 小时直射光 |
+| 💧 水分 | ⭐⭐⭐ | 见干见湿，保持土壤湿润但不能积水 |
+| 🌱 难度 | ⭐⭐ | 比较容易，主要注意病虫害和整枝 |
+
+## 种植时间轴
+
+```mermaid
+graph LR
+    A[播种] -->|7-10天| B(发芽)
+    B -->|30天| C(移栽)
+    C -->|45天| D(开花)
+    D -->|60天| E[收获]
+    style A fill:#e1f8e8,stroke:#3ba66b
+    style E fill:#ffe4e6,stroke:#e11d48
+```
+
+## 避坑指南 🛡️
+
+> [!WARNING]
+> **不要浇水在叶子上！**
+> 番茄叶片沾水容易得晚疫病，请务必沿着根部浇水。
+
+### 常见问题
+1. **只长叶子不结果？**
+   - 原因：氮肥太多，光照不足。
+   - 对策：停止施氮肥，增加磷钾肥，修剪遮挡阳光的叶子。
+
+2. **果实屁股发黑（脐腐病）？**
+   - 原因：缺钙或水分不均。
+   - 对策：保持水分稳定，补充钙肥（如蛋壳粉）。
+
+## 步骤 Checklist
+
+- [ ] **准备土壤**：疏松透气，混合有机肥。
+- [ ] **播种**：种子埋深 0.5-1cm，保持湿润。
+- [ ] **移栽**：长出 4-5 片真叶时移栽到大盆。
+- [ ] **搭架**：植株长高后及时设立支架支撑。
+- [ ] **打侧芽**：摘除叶腋间长出的侧芽，集中营养。

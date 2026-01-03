@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-earth-50 text-earth-900;
+}
+
+.dark body {
+  @apply bg-earth-900 text-earth-50;
+}

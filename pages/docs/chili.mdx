@@ -1,0 +1,63 @@
+---
+title: 辣椒 (Chili)
+---
+
+import { crops } from '../../data/crops'
+import CropRadarChart from '../../components/RadarChart'
+
+# 辣椒种植指南 🌶️
+
+<div className="flex flex-col md:flex-row gap-8 my-8">
+  <div className="w-full md:w-1/2">
+    <img 
+      src={crops[3].image} 
+      alt="辣椒" 
+      className="rounded-2xl shadow-lg w-full h-64 object-cover"
+    />
+  </div>
+  <div className="w-full md:w-1/2">
+    <CropRadarChart data={crops[3].requirements} />
+  </div>
+</div>
+
+## 核心属性
+
+| 属性 | 等级 | 说明 |
+| :--- | :--- | :--- |
+| ☀️ 光照 | ⭐⭐⭐⭐⭐ | 喜热喜光，光照不足不结果 |
+| 💧 水分 | ⭐⭐ | 比较耐旱，忌积水 |
+| 🌱 难度 | ⭐⭐ | 皮实好养，产量高 |
+
+## 种植时间轴
+
+```mermaid
+graph LR
+    A[播种] -->|10天| B(发芽)
+    B -->|40天| C(现蕾)
+    C -->|20天| D(开花)
+    D -->|30天| E[采收]
+    style A fill:#e1f8e8,stroke:#3ba66b
+    style E fill:#fee2e2,stroke:#ef4444
+```
+
+## 避坑指南 🛡️
+
+> [!TIP]
+> **门椒要摘掉**
+> 第一朵花结的果（门椒）建议摘掉，防止它抢夺营养，影响后续长个。
+
+### 常见问题
+1. **落花落果？**
+   - 原因：温度太高或太低，或氮肥过多。
+   - 对策：控制温度，花期少施氮肥，多施磷钾肥。
+
+2. **只长树不结果？**
+   - 原因：光照不足或徒长。
+   - 对策：增加光照，修剪过密枝叶。
+
+## 步骤 Checklist
+
+- [ ] **催芽**：种子温水浸泡 4-6 小时。
+- [ ] **播种**：覆土 1cm，保持温暖（25-30℃）。
+- [ ] **移栽**：根系发达，建议用稍大的盆。
+- [ ] **整枝**：保留 2-3 个主枝，其余侧枝可适当修剪。

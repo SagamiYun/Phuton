@@ -1,0 +1,63 @@
+---
+title: 草莓 (Strawberry)
+---
+
+import { crops } from '../../data/crops'
+import CropRadarChart from '../../components/RadarChart'
+
+# 草莓种植指南 🍓
+
+<div className="flex flex-col md:flex-row gap-8 my-8">
+  <div className="w-full md:w-1/2">
+    <img 
+      src={crops[2].image} 
+      alt="草莓" 
+      className="rounded-2xl shadow-lg w-full h-64 object-cover"
+    />
+  </div>
+  <div className="w-full md:w-1/2">
+    <CropRadarChart data={crops[2].requirements} />
+  </div>
+</div>
+
+## 核心属性
+
+| 属性 | 等级 | 说明 |
+| :--- | :--- | :--- |
+| ☀️ 光照 | ⭐⭐⭐⭐ | 需要充足阳光，越晒越甜 |
+| 💧 水分 | ⭐⭐⭐ | 根系浅，怕旱也怕涝 |
+| 🌱 难度 | ⭐⭐⭐⭐ | 娇气小公主，需要精心呵护 |
+
+## 种植时间轴
+
+```mermaid
+graph LR
+    A[定植] -->|30天| B(长叶)
+    B -->|60天| C(开花)
+    C -->|30天| D(结果)
+    D -->|15天| E[成熟]
+    style A fill:#e1f8e8,stroke:#3ba66b
+    style E fill:#ffe4e6,stroke:#e11d48
+```
+
+## 避坑指南 🛡️
+
+> [!IMPORTANT]
+> **浅不露根，深不埋心**
+> 种植深度是关键！土不能埋住中心的生长点（芯），也不能让根露在外面。
+
+### 常见问题
+1. **果实畸形？**
+   - 原因：授粉不良。
+   - 对策：室内种植需要人工授粉（用毛笔刷花蕊）。
+
+2. **烂果？**
+   - 原因：果实接触潮湿土壤。
+   - 对策：果实长出后，在土面铺一层稻草或无纺布，把果实托起来。
+
+## 步骤 Checklist
+
+- [ ] **选苗**：购买脱毒苗，成活率高。
+- [ ] **定植**：注意“弓背”朝外（花序生长方向），方便果实挂在盆边。
+- [ ] **疏花疏果**：第一批花建议摘掉，让植株更强壮；每株保留 3-5 个果实。
+- [ ] **追肥**：开花结果期多施磷钾肥。

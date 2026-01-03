@@ -1,0 +1,36 @@
+---
+title: 首页
+---
+
+import Matcher from '../components/Matcher'
+
+<div className="text-center py-20">
+  <h1 className="text-5xl font-extrabold bg-clip-text text-transparent bg-gradient-to-r from-green-600 to-emerald-600 mb-6">打造你的私人植物园</h1>
+  <p className="text-xl text-stone-500 max-w-2xl mx-auto mb-12">不需要“绿手指”，只需要一点点科学。<br/>基于环境数据的智能选种指南，让种植变得简单而优雅。</p>
+  <div className="flex justify-center gap-4 mb-20">
+    <a href="/docs/tomato" className="px-6 py-3 bg-stone-900 text-white rounded-full font-medium hover:bg-stone-800 transition-colors">浏览图鉴</a>
+    <a href="#matcher" className="px-6 py-3 bg-white text-stone-900 border border-stone-200 rounded-full font-medium hover:bg-stone-50 transition-colors">智能选种</a>
+  </div>
+</div>
+
+<div id="matcher" className="scroll-mt-20">
+  <Matcher />
+</div>
+
+<div className="mt-32 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+  <div className="p-6">
+    <div className="text-4xl mb-4">🧬</div>
+    <h3 className="text-lg font-bold mb-2">科学种植</h3>
+    <p className="text-stone-500 text-sm">基于光照、水分、空间等多维数据分析，拒绝玄学。</p>
+  </div>
+  <div className="p-6">
+    <div className="text-4xl mb-4">🎨</div>
+    <h3 className="text-lg font-bold mb-2">美学指南</h3>
+    <p className="text-stone-500 text-sm">极简现代的 UI 设计，让查阅资料也成为一种享受。</p>
+  </div>
+  <div className="p-6">
+    <div className="text-4xl mb-4">📱</div>
+    <h3 className="text-lg font-bold mb-2">全端适配</h3>
+    <p className="text-stone-500 text-sm">无论在手机还是电脑，都能获得最佳的阅读体验。</p>
+  </div>
+</div>
