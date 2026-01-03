@@ -1,0 +1,112 @@
+{
+    "site": {
+        "title": "Phuton",
+        "footer": "Phuton"
+    },
+    "home": {
+        "hero": {
+            "title": "打造你的私人植物园",
+            "subtitle": "不需要绿手指，只需要一点点科学。",
+            "description": "基于环境数据的智能选种指南，让种植变得简单而优雅。",
+            "browseCatalog": "浏览图鉴",
+            "smartPicker": "智能选种"
+        },
+        "features": {
+            "science": {
+                "title": "科学种植",
+                "description": "基于光照、水分、空间等多维数据分析，拒绝玄学。"
+            },
+            "design": {
+                "title": "美学指南",
+                "description": "极简现代的 UI 设计，让查阅资料也成为一种享受。"
+            },
+            "responsive": {
+                "title": "全端适配",
+                "description": "无论在手机还是电脑，都能获得最佳的阅读体验。"
+            }
+        }
+    },
+    "matcher": {
+        "title": "智能选种向导",
+        "subtitle": "回答 3 个简单问题，找到你的本命植物",
+        "sunlight": {
+            "label": "光照条件",
+            "low": "阴暗角落 (<2h)",
+            "medium": "半日照 (2-4h)",
+            "high": "全日照 (>6h)"
+        },
+        "space": {
+            "label": "种植空间",
+            "windowsill": "窗台/桌面",
+            "balcony": "阳台/露台",
+            "garden": "庭院/菜地"
+        },
+        "watering": {
+            "label": "照料频率",
+            "diligent": "勤劳园丁 (每天浇水)",
+            "lazy": "佛系懒人 (想起来才浇)"
+        },
+        "startMatching": "开始匹配 ✨",
+        "recommendations": "为您推荐的作物 🌱",
+        "retest": "重新测试",
+        "noResults": "哎呀，环境太苛刻了，试着改善一下条件吧？"
+    },
+    "cropCard": {
+        "matchScore": "匹配度"
+    },
+    "radarChart": {
+        "sunlight": "光照",
+        "water": "水分",
+        "drainage": "排水",
+        "space": "空间",
+        "difficulty": "难度",
+        "attributes": "作物属性"
+    },
+    "crops": {
+        "tomato": {
+            "name": "番茄",
+            "description": "番茄是家庭种植中最受欢迎的蔬菜之一，果实鲜美多汁。",
+            "tags": [
+                "新手友好",
+                "阳台",
+                "喜光"
+            ]
+        },
+        "mint": {
+            "name": "薄荷",
+            "description": "薄荷生命力极强，适合新手，可用于泡茶或烹饪。",
+            "tags": [
+                "极易成活",
+                "香草",
+                "耐阴"
+            ]
+        },
+        "strawberry": {
+            "name": "草莓",
+            "description": "草莓香甜可口，但需要精心的照料和充足的阳光。",
+            "tags": [
+                "高颜值",
+                "需精心照料",
+                "喜光"
+            ]
+        },
+        "chili": {
+            "name": "辣椒",
+            "description": "辣椒品种繁多，种植简单，是厨房必备的调味品。",
+            "tags": [
+                "调味必备",
+                "耐热",
+                "多产"
+            ]
+        },
+        "lettuce": {
+            "name": "生菜",
+            "description": "生菜生长速度快，适合水培或土培，是沙拉的主角。",
+            "tags": [
+                "速生",
+                "耐阴",
+                "沙拉"
+            ]
+        }
+    }
+}

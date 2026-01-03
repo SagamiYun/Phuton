@@ -1,0 +1,64 @@
+---
+title: Chili Pepper
+---
+
+import { crops } from '../../data/crops'
+import CropRadarChart from '../../components/RadarChart'
+
+# Chili Pepper Growing Guide 🌶️
+
+<div className="flex flex-col md:flex-row gap-8 my-8">
+  <div className="w-full md:w-1/2">
+    <img 
+      src={crops[3].image} 
+      alt="Chili Pepper" 
+      className="rounded-2xl shadow-lg w-full h-64 object-cover"
+    />
+  </div>
+  <div className="w-full md:w-1/2">
+    <CropRadarChart data={crops[3].requirements} />
+  </div>
+</div>
+
+## Core Attributes
+
+| Attribute | Rating | Description |
+| :--- | :--- | :--- |
+| ☀️ Light | ⭐⭐⭐⭐⭐ | Full sun lover, the more the better |
+| 💧 Water | ⭐⭐ | Drought tolerant, water when soil is dry |
+| 🌱 Difficulty | ⭐⭐ | Easy and rewarding, great for beginners |
+
+## Growing Timeline
+
+```mermaid
+graph LR
+    A[Sowing] -->|10-14 days| B(Germination)
+    B -->|45 days| C(Transplant)
+    C -->|30 days| D(Flowering)
+    D -->|45 days| E[Harvest]
+    style A fill:#e1f8e8,stroke:#3ba66b
+    style E fill:#fef3c7,stroke:#d97706
+```
+
+## Growing Tips 🛡️
+
+> [!TIP]
+> **Stress for heat!**
+> Slight water stress can increase capsaicin levels, making peppers hotter.
+
+### FAQ
+1. **Flowers dropping off?**
+   - Cause: Temperature extremes or inconsistent watering.
+   - Solution: Maintain consistent care during flowering period.
+
+2. **Slow to ripen?**
+   - Cause: Cool temperatures.
+   - Solution: Peppers need warmth to ripen. Be patient or move to warmer spot.
+
+## Step Checklist
+
+- [ ] **Start early**: Chilis need a long growing season.
+- [ ] **Warm germination**: Seeds need 25-30°C to germinate.
+- [ ] **Harden off**: Gradually acclimate to outdoor conditions.
+- [ ] **Support plants**: Stake if fruit is heavy.
+- [ ] **Continuous harvest**: Pick regularly to encourage more fruit.

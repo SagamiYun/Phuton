@@ -1,0 +1,64 @@
+---
+title: Lettuce
+---
+
+import { crops } from '../../data/crops'
+import CropRadarChart from '../../components/RadarChart'
+
+# Lettuce Growing Guide 🥬
+
+<div className="flex flex-col md:flex-row gap-8 my-8">
+  <div className="w-full md:w-1/2">
+    <img 
+      src={crops[4].image} 
+      alt="Lettuce" 
+      className="rounded-2xl shadow-lg w-full h-64 object-cover"
+    />
+  </div>
+  <div className="w-full md:w-1/2">
+    <CropRadarChart data={crops[4].requirements} />
+  </div>
+</div>
+
+## Core Attributes
+
+| Attribute | Rating | Description |
+| :--- | :--- | :--- |
+| ☀️ Light | ⭐⭐⭐ | Prefers cool conditions, tolerates partial shade |
+| 💧 Water | ⭐⭐⭐⭐ | Loves moisture, bitter when dry |
+| 🌱 Difficulty | ⭐ | Perfect beginner crop |
+
+## Growing Timeline
+
+```mermaid
+graph LR
+    A[Sowing] -->|3-5 days| B(Sprouting)
+    B -->|20 days| C(Thinning)
+    C -->|30 days| D(Mature Growth)
+    D -->|45 days| E[Harvest]
+    style A fill:#e1f8e8,stroke:#3ba66b
+    style E fill:#dcfce7,stroke:#16a34a
+```
+
+## Growing Tips 🛡️
+
+> [!NOTE]
+> **Cut and come again!**
+> Harvest outer leaves and let the center continue growing for multiple harvests.
+
+### FAQ
+1. **Bitter taste?**
+   - Cause: Heat stress, not enough water, or bolting (going to seed).
+   - Solution: Keep cool and well-watered, harvest before bolting.
+
+2. **Leggy seedlings?**
+   - Cause: Insufficient light or planting too densely.
+   - Solution: Increase light, thin seedlings to proper spacing.
+
+## Step Checklist
+
+- [ ] **Direct sow**: Lettuce transplants poorly - sow directly where it will grow.
+- [ ] **Surface sow**: Seeds need light to germinate - barely cover with soil.
+- [ ] **Keep moist**: Mist until sprouts emerge.
+- [ ] **Thin seedlings**: Space plants 15-20cm apart.
+- [ ] **Succession planting**: Sow every 2-3 weeks for continuous harvest.

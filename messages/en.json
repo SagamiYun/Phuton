@@ -1,0 +1,112 @@
+{
+    "site": {
+        "title": "Phuton",
+        "footer": "Phuton"
+    },
+    "home": {
+        "hero": {
+            "title": "Build Your Personal Garden",
+            "subtitle": "No green thumb required – just a little science.",
+            "description": "Smart plant selection guide based on environmental data. Make planting simple and elegant.",
+            "browseCatalog": "Browse Catalog",
+            "smartPicker": "Smart Picker"
+        },
+        "features": {
+            "science": {
+                "title": "Scientific Planting",
+                "description": "Multi-dimensional data analysis based on light, water, space, and more. No guesswork."
+            },
+            "design": {
+                "title": "Aesthetic Design",
+                "description": "Minimalist modern UI design. Even browsing documentation is a pleasure."
+            },
+            "responsive": {
+                "title": "Fully Responsive",
+                "description": "Get the best reading experience on any device – phone or desktop."
+            }
+        }
+    },
+    "matcher": {
+        "title": "Smart Plant Picker",
+        "subtitle": "Answer 3 simple questions to find your perfect plant",
+        "sunlight": {
+            "label": "Sunlight",
+            "low": "Shady Corner (<2h)",
+            "medium": "Partial Sun (2-4h)",
+            "high": "Full Sun (>6h)"
+        },
+        "space": {
+            "label": "Growing Space",
+            "windowsill": "Windowsill/Desktop",
+            "balcony": "Balcony/Patio",
+            "garden": "Garden/Yard"
+        },
+        "watering": {
+            "label": "Care Frequency",
+            "diligent": "Diligent Gardener (daily watering)",
+            "lazy": "Laid-back (water when remembered)"
+        },
+        "startMatching": "Start Matching ✨",
+        "recommendations": "Recommended Crops for You 🌱",
+        "retest": "Try Again",
+        "noResults": "Oops, conditions are too harsh. Try adjusting your environment?"
+    },
+    "cropCard": {
+        "matchScore": "Match"
+    },
+    "radarChart": {
+        "sunlight": "Light",
+        "water": "Water",
+        "drainage": "Drainage",
+        "space": "Space",
+        "difficulty": "Difficulty",
+        "attributes": "Crop Attributes"
+    },
+    "crops": {
+        "tomato": {
+            "name": "Tomato",
+            "description": "One of the most popular vegetables for home growing. Produces delicious, juicy fruits.",
+            "tags": [
+                "Beginner Friendly",
+                "Balcony",
+                "Sun Loving"
+            ]
+        },
+        "mint": {
+            "name": "Mint",
+            "description": "Extremely hardy and perfect for beginners. Great for tea or cooking.",
+            "tags": [
+                "Very Easy",
+                "Herb",
+                "Shade Tolerant"
+            ]
+        },
+        "strawberry": {
+            "name": "Strawberry",
+            "description": "Sweet and delicious, but requires careful attention and plenty of sunlight.",
+            "tags": [
+                "Beautiful",
+                "Needs Care",
+                "Sun Loving"
+            ]
+        },
+        "chili": {
+            "name": "Chili Pepper",
+            "description": "Many varieties available, easy to grow. A kitchen essential for spice lovers.",
+            "tags": [
+                "Essential Spice",
+                "Heat Tolerant",
+                "Prolific"
+            ]
+        },
+        "lettuce": {
+            "name": "Lettuce",
+            "description": "Fast-growing, suitable for hydroponics or soil. The star of any salad.",
+            "tags": [
+                "Fast Growing",
+                "Shade Tolerant",
+                "Salad"
+            ]
+        }
+    }
+}

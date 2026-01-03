@@ -1,0 +1,64 @@
+---
+title: Mint
+---
+
+import { crops } from '../../data/crops'
+import CropRadarChart from '../../components/RadarChart'
+
+# Mint Growing Guide 🌿
+
+<div className="flex flex-col md:flex-row gap-8 my-8">
+  <div className="w-full md:w-1/2">
+    <img 
+      src={crops[1].image} 
+      alt="Mint" 
+      className="rounded-2xl shadow-lg w-full h-64 object-cover"
+    />
+  </div>
+  <div className="w-full md:w-1/2">
+    <CropRadarChart data={crops[1].requirements} />
+  </div>
+</div>
+
+## Core Attributes
+
+| Attribute | Rating | Description |
+| :--- | :--- | :--- |
+| ☀️ Light | ⭐⭐ | Tolerates shade, prefers partial sun |
+| 💧 Water | ⭐⭐⭐⭐⭐ | Loves moisture, don't let it dry out |
+| 🌱 Difficulty | ⭐ | Extremely easy, almost unkillable |
+
+## Growing Timeline
+
+```mermaid
+graph LR
+    A[Planting] -->|7 days| B(Rooting)
+    B -->|14 days| C(Spreading)
+    C -->|30 days| D(Vigorous Growth)
+    D -->|Ongoing| E[Harvest Anytime]
+    style A fill:#e1f8e8,stroke:#3ba66b
+    style E fill:#dcfce7,stroke:#16a34a
+```
+
+## Tips & Tricks 🛡️
+
+> [!TIP]
+> **Contain the spread!**
+> Mint spreads aggressively. Plant in containers or use barriers to prevent it from taking over your garden.
+
+### FAQ
+1. **Leggy and weak?**
+   - Cause: Too much shade or overcrowding.
+   - Solution: Move to brighter location, harvest regularly to encourage bushy growth.
+
+2. **Leaves turning yellow?**
+   - Cause: Overwatering or poor drainage.
+   - Solution: Ensure good drainage, water only when top soil is dry.
+
+## Step Checklist
+
+- [ ] **Get cuttings**: Mint roots easily from cuttings - just put stems in water.
+- [ ] **Plant in container**: Use pots to control spreading.
+- [ ] **Water regularly**: Keep soil consistently moist.
+- [ ] **Harvest often**: Regular harvesting promotes bushier growth.
+- [ ] **Winter care**: Mint is perennial and will come back in spring.

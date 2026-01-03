@@ -1,0 +1,64 @@
+---
+title: Tomato
+---
+
+import { crops } from '../../data/crops'
+import CropRadarChart from '../../components/RadarChart'
+
+# Tomato Growing Guide 🍅
+
+<div className="flex flex-col md:flex-row gap-8 my-8">
+  <div className="w-full md:w-1/2">
+    <img 
+      src={crops[0].image} 
+      alt="Tomato" 
+      className="rounded-2xl shadow-lg w-full h-64 object-cover"
+    />
+  </div>
+  <div className="w-full md:w-1/2">
+    <CropRadarChart data={crops[0].requirements} />
+  </div>
+</div>
+
+## Core Attributes
+
+| Attribute | Rating | Description |
+| :--- | :--- | :--- |
+| ☀️ Light | ⭐⭐⭐⭐⭐ | Needs full sun, at least 6 hours of direct light daily |
+| 💧 Water | ⭐⭐⭐ | Keep soil moist but not waterlogged |
+| 🌱 Difficulty | ⭐⭐ | Relatively easy, focus on pest control and pruning |
+
+## Growing Timeline
+
+```mermaid
+graph LR
+    A[Sowing] -->|7-10 days| B(Germination)
+    B -->|30 days| C(Transplant)
+    C -->|45 days| D(Flowering)
+    D -->|60 days| E[Harvest]
+    style A fill:#e1f8e8,stroke:#3ba66b
+    style E fill:#ffe4e6,stroke:#e11d48
+```
+
+## Common Pitfalls 🛡️
+
+> [!WARNING]
+> **Don't water the leaves!**
+> Wet tomato leaves are prone to late blight. Always water at the base of the plant.
+
+### FAQ
+1. **Only leaves, no fruit?**
+   - Cause: Too much nitrogen, insufficient light.
+   - Solution: Stop nitrogen fertilizer, add phosphorus and potassium, prune leaves blocking sunlight.
+
+2. **Black bottom on fruit (Blossom End Rot)?**
+   - Cause: Calcium deficiency or inconsistent watering.
+   - Solution: Maintain consistent watering, add calcium (like crushed eggshells).
+
+## Step Checklist
+
+- [ ] **Prepare soil**: Loose and well-draining, mixed with organic fertilizer.
+- [ ] **Sow seeds**: Plant 0.5-1cm deep, keep moist.
+- [ ] **Transplant**: Move to larger pot when 4-5 true leaves appear.
+- [ ] **Stake**: Set up support stakes as plant grows taller.
+- [ ] **Prune suckers**: Remove side shoots from leaf axils to concentrate nutrients.

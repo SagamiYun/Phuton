@@ -1,0 +1,51 @@
+---
+title: Home
+---
+
+import Matcher from '../components/Matcher'
+import { useTranslations } from 'next-intl'
+
+export function Hero() {
+  const t = useTranslations('home.hero')
+  return (
+    <div className="text-center py-20">
+      <h1 className="text-5xl font-extrabold bg-clip-text text-transparent bg-gradient-to-r from-green-600 to-emerald-600 mb-6">{t('title')}</h1>
+      <p className="text-xl text-stone-500 max-w-2xl mx-auto mb-12">{t('subtitle')}<br/>{t('description')}</p>
+      <div className="flex justify-center gap-4 mb-20">
+        <a href="/en/docs/tomato" className="px-6 py-3 bg-stone-900 text-white rounded-full font-medium hover:bg-stone-800 transition-colors">{t('browseCatalog')}</a>
+        <a href="#matcher" className="px-6 py-3 bg-white text-stone-900 border border-stone-200 rounded-full font-medium hover:bg-stone-50 transition-colors">{t('smartPicker')}</a>
+      </div>
+    </div>
+  )
+}
+
+export function Features() {
+  const t = useTranslations('home.features')
+  return (
+    <div className="mt-32 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+      <div className="p-6">
+        <div className="text-4xl mb-4">🧬</div>
+        <h3 className="text-lg font-bold mb-2">{t('science.title')}</h3>
+        <p className="text-stone-500 text-sm">{t('science.description')}</p>
+      </div>
+      <div className="p-6">
+        <div className="text-4xl mb-4">🎨</div>
+        <h3 className="text-lg font-bold mb-2">{t('design.title')}</h3>
+        <p className="text-stone-500 text-sm">{t('design.description')}</p>
+      </div>
+      <div className="p-6">
+        <div className="text-4xl mb-4">📱</div>
+        <h3 className="text-lg font-bold mb-2">{t('responsive.title')}</h3>
+        <p className="text-stone-500 text-sm">{t('responsive.description')}</p>
+      </div>
+    </div>
+  )
+}
+
+<Hero />
+
+<div id="matcher" className="scroll-mt-20">
+  <Matcher />
+</div>
+
+<Features />

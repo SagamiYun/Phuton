@@ -1,11 +1,13 @@
 import Link from 'next/link';
+import { useTranslations } from 'next-intl';
 import { ArrowRight } from 'lucide-react';
 
 export default function CropCard({ crop, score }) {
+    const t = useTranslations('cropCard');
+
     return (
         <Link href={`/docs/${crop.id}`} className="block group">
             <div className="relative overflow-hidden rounded-2xl bg-white dark:bg-neutral-900 border border-stone-200 dark:border-stone-800 shadow-sm hover:shadow-md transition-all duration-300 hover:-translate-y-1">
-                {/* 图片区域 */}
                 <div className="h-48 overflow-hidden relative">
                     <img
                         src={crop.image}
@@ -13,11 +15,10 @@ export default function CropCard({ crop, score }) {
                         className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                     />
                     <div className="absolute top-2 right-2 bg-white/90 dark:bg-black/80 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-green-700 dark:text-green-400 shadow-sm">
-                        匹配度 {Math.round(score)}%
+                        {t('matchScore')} {Math.round(score)}%
                     </div>
                 </div>
 
-                {/* 内容区域 */}
                 <div className="p-5">
                     <div className="flex justify-between items-start mb-2">
                         <h3 className="text-xl font-bold text-stone-800 dark:text-stone-100">{crop.name}</h3>

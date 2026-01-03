@@ -1,0 +1,64 @@
+---
+title: Strawberry
+---
+
+import { crops } from '../../data/crops'
+import CropRadarChart from '../../components/RadarChart'
+
+# Strawberry Growing Guide 🍓
+
+<div className="flex flex-col md:flex-row gap-8 my-8">
+  <div className="w-full md:w-1/2">
+    <img 
+      src={crops[2].image} 
+      alt="Strawberry" 
+      className="rounded-2xl shadow-lg w-full h-64 object-cover"
+    />
+  </div>
+  <div className="w-full md:w-1/2">
+    <CropRadarChart data={crops[2].requirements} />
+  </div>
+</div>
+
+## Core Attributes
+
+| Attribute | Rating | Description |
+| :--- | :--- | :--- |
+| ☀️ Light | ⭐⭐⭐⭐ | Needs plenty of sunlight for sweet fruit |
+| 💧 Water | ⭐⭐⭐ | Regular watering, but hates soggy roots |
+| 🌱 Difficulty | ⭐⭐⭐⭐ | Requires attention but very rewarding |
+
+## Growing Timeline
+
+```mermaid
+graph LR
+    A[Planting] -->|14 days| B(Establishing)
+    B -->|30 days| C(Runner Growth)
+    C -->|60 days| D(Flowering)
+    D -->|30 days| E[Harvest]
+    style A fill:#e1f8e8,stroke:#3ba66b
+    style E fill:#ffe4e6,stroke:#e11d48
+```
+
+## Growing Tips 🛡️
+
+> [!IMPORTANT]
+> **Protect from birds!**
+> Birds love strawberries. Use netting to protect your harvest.
+
+### FAQ
+1. **Small or misshapen fruit?**
+   - Cause: Poor pollination or nutrient deficiency.
+   - Solution: Ensure bees can access flowers, add balanced fertilizer.
+
+2. **Runners taking over?**
+   - Cause: Normal strawberry behavior.
+   - Solution: Trim runners if you want larger fruit, or let them spread for more plants.
+
+## Step Checklist
+
+- [ ] **Choose variety**: Day-neutral types produce all season.
+- [ ] **Prepare bed**: Well-draining soil with compost.
+- [ ] **Plant crown level**: Keep crown above soil line.
+- [ ] **Mulch**: Straw helps keep fruit clean and soil moist.
+- [ ] **Remove first flowers**: Helps plant establish stronger roots first year.
